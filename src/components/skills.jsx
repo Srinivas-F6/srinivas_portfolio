@@ -7,11 +7,13 @@ const skills = [
     { name: "CSS", level: 80, category: "Front-end" },
     { name: "JavaScript", level: 85, category: "Front-end" },
     { name: "React.js", level: 90, category: "Front-end" },
+    { name: "Material UI", level: 60, category: "Front-end" },
 ,
     { name: "Spring Boot", level: 80, category: "Back-end" },
     { name: "Spring Data JPA", level: 95, category: "Back-end" },
     { name: "Spring Security", level: 90, category: "Back-end" },
     { name: "REST APIs", level: 97, category: "Back-end" },
+    { name: "Microservices", level: 70, category: "Back-end" },
 
     { name: "Java", level: 94, category: "Programming Language" },
     { name: "Python", level: 75, category: "Programming Language" },
@@ -38,7 +40,7 @@ export function Skills() {
 
 
     return (
-        <section id="skills" className="py-24 px-4 relative bg-secondary/30">
+        <section id="skills" className="py-15 px-4 relative bg-secondary/30">
             <div className="container mx-auto max-w-5xl">
                 <h2 className="text-3xl md:text-4xl font-bold mb-13 text-center">
                     My{" "}<span className="text-primary">Skills</span>

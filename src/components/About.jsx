@@ -5,7 +5,7 @@ import React from "react";
 
 export function About() {
     return (
-        <section id="about" className="py-24 px-4 relative">
+        <section id="about" className="py-15 px-4 relative">
             {" "}
             <div className="container mx-auto max-w-5xl">
                 <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
@@ -57,7 +57,7 @@ export function About() {
                                 </div>
                                 <div className="text-left">
                                     <h4 className="font-semibold text-lg">Backend Development</h4>
-                                    <p className="text-muted-foreground">Spring Boot (REST APIs, JPA, Spring Security, DTO, Validation, Filters)</p>
+                                    <p className="text-muted-foreground">Spring Boot (REST APIs, JPA, Spring Security, DTO, Validation, Filters), Microservices</p>
                                 </div>
                             </div>
                         </div>
